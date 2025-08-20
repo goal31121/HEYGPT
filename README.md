@@ -20,10 +20,7 @@ heygpt stream
 
 - [UI demo](./.github/images/stream.png)
 
-## Installation
 
-- There is an optional dependency of `fzf` for interactive prompt selection. You can install it using your package manager.
-- refer: [fzf README](https://github.com/junegunn/fzf#installation) for more info on steps to install `fzf`.
 
 ```bash
 pip install heygptcli
